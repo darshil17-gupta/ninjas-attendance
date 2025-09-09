@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ninjas Attendance for Rural Schools</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffa8b6; /* Overall background */
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #d5a8bd; /* Navbar color */
+      padding: 25px 40px; /* Bigger navbar */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .navbar h1 {
+      margin: 0;
+      font-size: 28px; /* Bigger text */
+      color: #333;
+      font-weight: bold;
+    }
+    .nav-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+    .nav-links li {
+      margin: 0 20px;
+    }
+    .nav-links a {
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px; /* Bigger font */
+      padding: 10px 15px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .nav-links a:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    /* Container */
+    .container {
+      padding: 40px;
+    }
+    h2 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 14px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background: #d0bdf4;
+      color: #333;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    /* Footer */
+    .footer {
+      background: #d0bdf4;
+      color: #333;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h1>Ninjas Daily Attendance</h1>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#attendance">Attendance</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#help">Help</a></li>
+    </ul>
+  </div>
+
+  <!-- Home Section -->
+  <div class="container" id="home">
+    <h2>Welcome to Ninjas Daily Attendance Page</h2>
+    <p>
+      Ninjas Attendance System is designed for rural schools to track student attendance easily using
+      QR Codes and RFID cards. The platform is offline-first, ensuring data is recorded even without internet access.
+    </p>
+  </div>
+
+  <!-- Attendance Section -->
+  <div class="container" id="attendance">
+    <h2>Student Attendance Records (Class 5th)</h2>
+    <p>Below is the attendance data for students:</p>
+
+    <table>
+      <tr>
+        <th>Student ID</th>
+        <th>Name</th>
+        <th>Class</th>
+        <th>Status</th>
+        <th>Date</th>
+      </tr>
+      <tr><td>1</td><td>Salman Khan</td><td>5th</td><td>Present</td><td>09-09-2025</td></tr>
+      <tr><td>2</td><td>Aneet Padda</td><td>5th</td><td>Absent</td><td>09-09-2025</td></tr>
+      <tr><td>3</td><td>Disha Patni</td><td>5th</td><td>Present</td><td>09-09-2025</td></tr>
+      <tr><td>4</td><td>Ahaan Pandey</td><td>5th</td><td>Present</td><td>09-09-2025</td></tr>
+      <tr><td>5</td><td>Shraddha Kapoor</td><td>5th</td><td>Absent</td><td>09-09-2025</td></tr>
+      <tr><td>6</td><td>Janvi Kapoor</td><td>5th</td><td>Present</td><td>09-09-2025</td></tr>
+      <tr><td>7</td><td>Ananya Pandey</td><td>5th</td><td>Present</td><td>09-09-2025</td></tr>
+      <tr><td>8</td><td>Tripti Dimri</td><td>5th</td><td>Absent</td><td>09-09-2025</td></tr>
+      <tr><td>9</td><td>Kriti sanon</td><td>5th</td><td>Present</td><td>09-09-2025</td></tr>
+      <tr><td>10</td><td>Rashmika Mandanna</td><td>5th</td><td>Present</td><td>09-09-2025</td></tr>
+    </table>
+  </div>
+
+  <!-- About Section -->
+  <div class="container" id="about">
+    <h2>About Us</h2>
+    <p>
+      We are a team of innovators (Agile Ninjas) who believe in transforming rural education through technology.
+      Our attendance system is built to help schools reduce manual effort and bring transparency for parents and teachers.
+    </p>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="container" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: ninjas@attendance.org</p>
+    <p>Phone: +91 9876543210</p>
+    <p>Address: Government of Punjab, India</p>
+  </div>
+
+  <!-- Help Section -->
+  <div class="container" id="help">
+    <h2>Help & Support</h2>
+    <p>If you face any issues with the system, please reach out to our support team via the contact details above.</p>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    &copy; 2025 Ninjas Attendance | Designed for Rural Schools
+  </div>
+
+</body>
+</html>
